@@ -1,0 +1,5 @@
+[
+  {"nome": "Claude Code", "tipo": "github", "url": "https://api.github.com/repos/anthropics/claude-code/releases"},
+  {"nome": "n8n", "tipo": "github", "url": "https://api.github.com/repos/n8n-io/n8n/releases", "filtro": "^n8n@"},
+  {"nome": "Blog do n8n", "tipo": "rss", "url": "https://blog.n8n.io/rss/"}
+]
